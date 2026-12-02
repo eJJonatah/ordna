@@ -1,3 +1,6 @@
+> Ejjonatah:
+Added markdown support and widened the taskview modal
+
 # Ordna
 
 ## A Kanban that lives inside your repo.
