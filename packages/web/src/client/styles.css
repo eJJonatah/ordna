@@ -1031,7 +1031,7 @@ select {
 
 .modal {
 	width: 100%;
-	max-width: 780px;
+	max-width: min(1400px, 94vw);
 	background: var(--bg-1);
 	border: 1px solid var(--line);
 	border-radius: var(--r-xl);
@@ -1117,7 +1117,7 @@ select {
 
 .modal-grid {
 	display: grid;
-	grid-template-columns: 1fr 240px;
+	grid-template-columns: minmax(0, 1fr) 260px;
 	gap: 24px;
 	padding: 0 24px 24px;
 }
