@@ -3,6 +3,7 @@ import type { AgentHookInfo, OrdnaConfig, WireTask } from "../shared/types.js";
 import { AcceptanceList } from "./AcceptanceList.js";
 import { AcceptanceView } from "./AcceptanceView.js";
 import { ConfirmDialog } from "./ConfirmDialog.js";
+import { Markdown } from "./Markdown.js";
 import { TagInput } from "./TagInput.js";
 import {
 	ACCEPTANCE_HEADING_RE,
@@ -439,7 +440,7 @@ export function TaskModal({
 									<div key={`${section.heading}-${idx}`} className="section">
 										<span className="section-label">{section.heading}</span>
 										{section.content ? (
-											<p className="section-body">{section.content}</p>
+											<Markdown className="section-body" source={section.content} />
 										) : (
 											<div className="section-empty">—</div>
 										)}
